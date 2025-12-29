@@ -5,12 +5,13 @@
 ### Python Basics Cheat Sheet
 
 #### Data Types Quick Reference
+
 ```
 📝 STRING (Text)
 Examples: "Hello", "Python is fun!", "123"
 How to use: name = "Alex"
 
-🔢 INTEGER (Whole Numbers)  
+🔢 INTEGER (Whole Numbers)
 Examples: 5, -3, 0, 100
 How to use: age = 11
 
@@ -28,6 +29,7 @@ How to use: fruits = ["apple", "banana", "orange"]
 ```
 
 #### Essential Python Commands
+
 ```python
 # 💬 Talking to the User
 print("Hello World!")           # Show message on screen
@@ -35,7 +37,7 @@ name = input("What's your name? ")  # Ask user for input
 
 # 🧮 Math Operations
 result = 5 + 3    # Addition (8)
-result = 10 - 4   # Subtraction (6)  
+result = 10 - 4   # Subtraction (6)
 result = 6 * 7    # Multiplication (42)
 result = 15 / 3   # Division (5.0)
 
@@ -67,29 +69,34 @@ say_hello("Alex")  # Call the function
 #### Essential Scratch Blocks Categories
 
 **🎯 Motion Blocks (Blue)**
+
 - `move 10 steps` - Make sprite move forward
 - `turn 15 degrees` - Rotate sprite
 - `go to x: 0 y: 0` - Move to specific position
 - `glide to x: 0 y: 0` - Smooth movement
 
 **👀 Looks Blocks (Purple)**
+
 - `say "Hello!" for 2 seconds` - Speech bubble
 - `change color effect by 25` - Change appearance
 - `set size to 100%` - Make bigger or smaller
 - `show` / `hide` - Make sprite visible/invisible
 
 **🔊 Sound Blocks (Pink)**
+
 - `play sound "meow" until done` - Play sound file
 - `change volume by -10` - Adjust loudness
 - `set instrument to 1` - Choose instrument
 - `play note 60 for 0.5 beats` - Musical notes
 
 **📝 Variables Blocks (Orange)**
+
 - `set score to 0` - Create and set variable
 - `change score by 1` - Add to variable
 - `show variable score` - Display on screen
 
 **🎮 Events Blocks (Yellow)**
+
 - `when flag clicked` - Start program
 - `when key space pressed` - Keyboard input
 - `when sprite clicked` - Mouse click
@@ -98,6 +105,7 @@ say_hello("Alex")  # Call the function
 ### AI and Machine Learning Concepts for Kids
 
 #### What is Artificial Intelligence?
+
 ```
 🤖 AI is like teaching computers to think and learn!
 
@@ -110,6 +118,7 @@ Examples of AI you use every day:
 ```
 
 #### Machine Learning Simplified
+
 ```
 🧠 Machine Learning = Teaching computers to learn patterns
 
@@ -125,12 +134,13 @@ The 3-Step Process:
 ```
 
 #### Types of Machine Learning (Kid-Friendly)
+
 ```
 👨‍🏫 SUPERVISED LEARNING
 Like learning with a teacher who gives you the answers
 Example: Showing computer 100 photos labeled "cat" or "dog"
 
-🕵️ UNSUPERVISED LEARNING  
+🕵️ UNSUPERVISED LEARNING
 Like finding patterns without knowing the answers
 Example: Computer groups similar music without knowing genres
 
@@ -144,17 +154,19 @@ Example: AI learning to play games by trying and getting points
 ### Common Python Errors and Solutions
 
 #### SyntaxError: invalid syntax
+
 ```python
 # ❌ WRONG
 print("Hello World!"
 
-# ✅ CORRECT  
+# ✅ CORRECT
 print("Hello World!")
 
 💡 TIP: Check for missing parentheses, quotes, or colons!
 ```
 
 #### NameError: name 'variable' is not defined
+
 ```python
 # ❌ WRONG
 print(name)  # name was never created
@@ -167,6 +179,7 @@ print(name)
 ```
 
 #### IndentationError: expected an indented block
+
 ```python
 # ❌ WRONG
 if age > 10:
@@ -180,6 +193,7 @@ if age > 10:
 ```
 
 #### TypeError: unsupported operand type(s)
+
 ```python
 # ❌ WRONG
 age = input("How old are you? ")  # This is a string!
@@ -195,6 +209,7 @@ next_year = age + 1
 ### Scratch Troubleshooting
 
 #### My sprite won't move!
+
 ```
 🔍 CHECK:
 - Is there a "when flag clicked" block?
@@ -204,6 +219,7 @@ next_year = age + 1
 ```
 
 #### My program runs too fast!
+
 ```
 💡 SOLUTIONS:
 - Add "wait 1 seconds" blocks between actions
@@ -212,6 +228,7 @@ next_year = age + 1
 ```
 
 #### Sounds aren't playing!
+
 ```
 🔊 CHECK:
 - Is your computer volume turned up?
@@ -225,6 +242,7 @@ next_year = age + 1
 ### Weekly Learning Checklist
 
 #### Week 1-4: Computer Fundamentals ✅
+
 - [ ] I can explain what a computer is and how it works
 - [ ] I can organize files and folders on my Mac
 - [ ] I understand what algorithms are
@@ -232,6 +250,7 @@ next_year = age + 1
 - [ ] I can create simple flowcharts
 
 #### Week 5-12: Scratch Programming ✅
+
 - [ ] I can create and move sprites
 - [ ] I can use loops to repeat actions
 - [ ] I can make decisions with if/then blocks
@@ -242,6 +261,7 @@ next_year = age + 1
 - [ ] I completed at least 3 Scratch projects
 
 #### Week 13-24: Python Programming ✅
+
 - [ ] I can write basic Python programs
 - [ ] I understand variables and data types
 - [ ] I can use input() and print() functions
@@ -252,6 +272,7 @@ next_year = age + 1
 - [ ] I completed at least 5 Python projects
 
 #### Week 25-28: Web Development ✅
+
 - [ ] I can write basic HTML
 - [ ] I can style pages with CSS
 - [ ] I can create responsive websites
@@ -259,6 +280,7 @@ next_year = age + 1
 - [ ] I created my own portfolio website
 
 #### Week 29-36: AI and Machine Learning ✅
+
 - [ ] I can explain what AI is in simple terms
 - [ ] I understand how machine learning works
 - [ ] I can train a simple ML model
@@ -269,13 +291,14 @@ next_year = age + 1
 ### Skills Assessment Rubric
 
 #### Programming Skills
+
 ```
 🌟 BEGINNER (Just Starting)
 - Can follow step-by-step instructions
 - Understands basic concepts with help
 - Completes simple exercises
 
-⭐ DEVELOPING (Getting Better)  
+⭐ DEVELOPING (Getting Better)
 - Can modify existing code examples
 - Solves problems with some guidance
 - Explains basic concepts to others
@@ -292,6 +315,7 @@ next_year = age + 1
 ```
 
 #### Problem-Solving Skills
+
 ```
 🔍 IDENTIFYING PROBLEMS
 Beginner: Recognizes when something isn't working
@@ -315,6 +339,7 @@ Advanced: Adapts and improves solutions creatively
 ### Effective Learning Techniques
 
 #### The 5-Minute Rule
+
 ```
 😰 Feeling stuck or frustrated?
 ⏰ Take a 5-minute break!
@@ -324,6 +349,7 @@ Advanced: Adapts and improves solutions creatively
 ```
 
 #### Rubber Duck Debugging
+
 ```
 🦆 Get a rubber duck (or stuffed animal)
 🗣️ Explain your code line by line to the duck
@@ -332,6 +358,7 @@ Advanced: Adapts and improves solutions creatively
 ```
 
 #### The Teaching Test
+
 ```
 👨‍🏫 Can you teach it to someone else?
 📝 Try explaining concepts in your own words
@@ -342,14 +369,16 @@ Advanced: Adapts and improves solutions creatively
 ### Memory Aids and Mnemonics
 
 #### Python Data Types (SIFB)
+
 ```
 🍕 S - STRING (text in quotes)
-🔢 I - INTEGER (whole numbers)  
+🔢 I - INTEGER (whole numbers)
 💰 F - FLOAT (decimal numbers)
 ✅ B - BOOLEAN (True or False)
 ```
 
 #### Programming Logic (IPO)
+
 ```
 📥 I - INPUT (get information)
 ⚙️ P - PROCESS (do something with it)
@@ -357,6 +386,7 @@ Advanced: Adapts and improves solutions creatively
 ```
 
 #### Debugging Steps (DIME)
+
 ```
 🔍 D - DESCRIBE the problem
 🕵️ I - INVESTIGATE the code
@@ -369,6 +399,7 @@ Advanced: Adapts and improves solutions creatively
 ### How to Support Your Young Programmer
 
 #### Daily Encouragement
+
 ```
 ✅ DO SAY:
 "I'm proud of how hard you're working!"
@@ -384,6 +415,7 @@ Advanced: Adapts and improves solutions creatively
 ```
 
 #### Creating a Learning Environment
+
 ```
 🏠 PHYSICAL SPACE:
 - Quiet area with good lighting
@@ -399,6 +431,7 @@ Advanced: Adapts and improves solutions creatively
 ```
 
 #### When to Offer Help
+
 ```
 🤝 OFFER HELP WHEN:
 - Child asks for assistance
@@ -416,6 +449,7 @@ Advanced: Adapts and improves solutions creatively
 ### Understanding Your Child's Progress
 
 #### Normal Learning Patterns
+
 ```
 📈 EXPECT:
 - Periods of rapid progress followed by plateaus
@@ -431,6 +465,7 @@ Advanced: Adapts and improves solutions creatively
 ```
 
 #### Signs of Healthy Progress
+
 ```
 🌱 POSITIVE INDICATORS:
 - Asks "what if" questions about code
@@ -443,10 +478,11 @@ Advanced: Adapts and improves solutions creatively
 ## Additional Resources and References
 
 ### Recommended Books
+
 ```
 📚 FOR STUDENTS:
 - "Python for Kids" by Jason Briggs
-- "Coding Games in Scratch" by Jon Woodcock  
+- "Coding Games in Scratch" by Jon Woodcock
 - "Hello World!" by Warren Sande
 - "Girls Who Code: Learn to Code and Change the World"
 
@@ -457,6 +493,7 @@ Advanced: Adapts and improves solutions creatively
 ```
 
 ### Online Communities and Support
+
 ```
 🌐 KID-FRIENDLY PLATFORMS:
 - Scratch Community (scratch.mit.edu)
@@ -472,6 +509,7 @@ Advanced: Adapts and improves solutions creatively
 ```
 
 ### Emergency Troubleshooting Contacts
+
 ```
 🆘 WHEN YOU NEED HELP:
 1. Check the troubleshooting guide first
@@ -481,4 +519,3 @@ Advanced: Adapts and improves solutions creatively
 5. Reach out to school computer teacher
 6. Join parent coding support groups
 ```
-
